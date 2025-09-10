@@ -1,8 +1,11 @@
 #  Sales Performance Dashboard
 
-## Project Overview
-This project focuses on building a **Sales Performance Dashboard using Excel** to analyze and visualize sales data.  
-The goal was to explore, clean, and transform raw data into meaningful insights that highlight **business performance trends** across regions, product categories, and time periods.
+## ** Project Overview**
+This project is part of the **Elevvo Pathways Platform Internship 2025**, which provided me the opportunity to apply data analytics skills in real-world scenarios.  
+
+The focus of this task was on building a **Sales Performance Dashboard using Excel** to analyze and visualize sales data.  
+The goal was to explore, clean, and transform raw data into **meaningful insights** that highlight **business performance trends** across regions, product categories, and time periods.
+
 
 ## Objectives
 - Clean and prepare the raw sales dataset for analysis.  
